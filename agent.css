@@ -1,0 +1,12 @@
+.nav-elements > a{
+    margin: 1rem;
+    text-decoration: none;
+}
+
+#left-side-nav{
+    margin-right: 38rem;
+}
+
+#right-side-nav{
+    margin-left: 39rem;
+}

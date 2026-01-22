@@ -1,0 +1,41 @@
+
+.nav-elements > a{
+    margin: 1rem;
+    text-decoration: none;
+}
+
+body>main {
+    text-align: center;
+    padding: 24vh;
+    
+}
+body>main>section{
+    border: 1px solid rgb(85, 81, 81);
+    border-radius: 20px;
+    display: inline-block;
+    padding: 1rem;
+    width: 30vw;
+   
+}
+
+#main-input{
+    display: block;
+    border: 0;
+    margin-bottom: 0.5rem;
+}
+.main-buttom{
+    border-radius: 1000px;
+    padding: 0.4rem;
+    
+}
+#other-buttoms{
+    float: left;
+}
+
+#left-side-nav{
+    margin-right: 38rem;
+}
+
+#right-side-nav{
+    margin-left: 39rem;
+}
